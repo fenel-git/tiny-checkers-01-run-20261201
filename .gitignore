@@ -1,0 +1,9 @@
+# Submission snapshot allowlist; research and transcripts stay local.
+/*
+!/.gitignore
+!/main.py
+!/LICENSE
+!/README.md
+!/.makefun/
+/.makefun/*
+!/.makefun/owner.json
